@@ -1,0 +1,16 @@
+{
+  "name": "Board Stats Power-Up",
+  "description": "Counts custom fields, checklists, and open cards on the board.",
+  "author": "Gabriel Jauregui",
+  "capabilities": {
+    "board-buttons": {
+      "enabled": true
+    }
+  },
+  "icon": {
+    "url": "https://images.icon-icons.com/4322/PNG/512/circle_load_reload_arrow_refresh_loading_rotate_icon_267850.png"
+  },
+  "iframeConnector": {
+    "url": "https://mid-level.org/index.html"
+  }
+}
